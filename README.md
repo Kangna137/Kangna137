@@ -116,7 +116,7 @@ I learn by combining **theory, mathematics, independent implementation, experime
 ## 🤝 Connect
 
 - GitHub: [@Kangna137](https://github.com/Kangna137)
-- LinkedIn: Add your public LinkedIn URL when ready.
+- LinkedIn: (https://www.linkedin.com/in/kangna-sarahia-732b65450/).
 
 <div align="center">
 
