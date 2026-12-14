@@ -6,9 +6,7 @@
 
 ### Data Science | Machine Learning | Deep Learning | Data Analytics
 
-I build practical projects to understand how data-driven systems work — from data preparation and exploratory analysis to model implementation, evaluation, and interactive applications.
-
-My approach is to understand the concepts and mathematics, implement them independently, test the results, and document the limitations.
+I explore and build practical data-driven projects — from data preparation and exploratory analysis to machine-learning workflows, evaluation, and interactive applications. I use Python, ML concepts, and AI tools where appropriate, while aiming to understand and document the work honestly.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kangna137-181717?style=for-the-badge&logo=github)](https://github.com/Kangna137)
 
@@ -19,8 +17,9 @@ My approach is to understand the concepts and mathematics, implement them indepe
 ## About Me
 
 - Developing practical skills in Data Science, Machine Learning, Deep Learning, and AI.
-- Interested in understanding algorithms rather than relying only on ready-made implementations.
-- Have built projects in computer vision, machine learning, anomaly detection, and business intelligence.
+- Interested in understanding algorithms, model behaviour, and the mathematics behind machine learning.
+- Portfolio work includes algorithm implementations, anomaly detection, computer vision exploration, and business intelligence.
+- Use AI tools as development support where appropriate, with transparent descriptions of AI-assisted work.
 - Currently strengthening ML and deep-learning fundamentals, including gradient descent, loss functions, optimization, and model evaluation.
 - Prefer clear experiments, measurable results, and honest documentation of project limitations.
 
@@ -44,12 +43,12 @@ My approach is to understand the concepts and mathematics, implement them indepe
 ## Featured Projects
 
 ### 1. [AI Animal Classifier](https://github.com/Kangna137/AI-Animal-Classifier)
-**Computer Vision · Deep Learning · PyTorch · ResNet18 · Flet**
+**AI-Assisted Development · Computer Vision · PyTorch · ResNet18 · Flet**
 
-- Classifies images across 10 animal categories using a ResNet18 model.
-- Includes model training and evaluation scripts with optional CUDA support.
-- Desktop application presents the predicted class, confidence score, and Top-3 predictions.
-- See the repository for implementation details, evaluation methodology, and current limitations.
+- An AI-assisted project explored using Python and machine-learning knowledge.
+- Covers an image-classification workflow with ResNet18, including preprocessing, training, evaluation, and prediction scripts.
+- Includes a Flet desktop interface for predicted classes, confidence scores, and Top-3 predictions.
+- See the repository for the development approach, implementation details, evaluation methodology, and limitations.
 
 ### 2. [ML Algorithm Lab](https://github.com/Kangna137/ML-Algorithm-Lab)
 **Machine Learning · Python · NumPy · Streamlit**
@@ -83,7 +82,7 @@ My approach is to understand the concepts and mathematics, implement them indepe
 
 1. Understand the problem and the underlying concepts.
 2. Prepare and inspect the data.
-3. Implement the model or analytical workflow.
+3. Implement or explore the analytical workflow, using AI assistance transparently when applicable.
 4. Evaluate results and investigate errors.
 5. Document assumptions, limitations, and reproducible steps.
 
