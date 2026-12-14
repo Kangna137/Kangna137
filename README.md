@@ -1,13 +1,14 @@
 <!-- Profile README for github.com/Kangna137 -->
+
 <div align="center">
 
 # Hi, I'm Kangna Sarahia 👋
 
-### Data Science · Machine Learning · Deep Learning · Artificial Intelligence
+### Data Science | Machine Learning | Deep Learning | Data Analytics
 
-I enjoy understanding how intelligent systems work — from data preparation and classical ML algorithms to neural networks, computer vision, and language technologies.
+I build practical projects to understand how data-driven systems work — from data preparation and exploratory analysis to model implementation, evaluation, and interactive applications.
 
-I learn by combining **theory, mathematics, independent implementation, experimentation, and practical projects**.
+My approach is to understand the concepts and mathematics, implement them independently, test the results, and document the limitations.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kangna137-181717?style=for-the-badge&logo=github)](https://github.com/Kangna137)
 
@@ -15,108 +16,81 @@ I learn by combining **theory, mathematics, independent implementation, experime
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- Building practical skills across **Data Science, Machine Learning, and AI**.
-- Interested in implementing algorithms and understanding their underlying mathematics.
-- Have worked on projects involving computer vision, custom ML algorithms, anomaly detection, and business intelligence.
-- Currently focusing on **ML interview preparation, algorithm implementation, and Greedy Algorithms**.
-- Exploring advanced topics including CNNs, Transformers, LLM applications, and AI agents as future learning goals.
+- Developing practical skills in Data Science, Machine Learning, Deep Learning, and AI.
+- Interested in understanding algorithms rather than relying only on ready-made implementations.
+- Have built projects in computer vision, machine learning, anomaly detection, and business intelligence.
+- Currently strengthening ML and deep-learning fundamentals, including gradient descent, loss functions, optimization, and model evaluation.
+- Prefer clear experiments, measurable results, and honest documentation of project limitations.
 
-## 🧰 Technical Skills
+## Technical Skills
 
-| Area | Topics and tools |
+| Area | Tools and concepts |
 |---|---|
-| Programming | Python, OOP, functions, modules, exception handling |
-| Data Science | NumPy, Pandas, data cleaning, EDA, feature engineering |
+| Programming | Python, OOP |
+| Data handling | NumPy, Pandas, data cleaning, EDA, feature engineering |
 | Visualization & BI | Matplotlib, Seaborn, Plotly, Excel, Power BI, Tableau |
-| Statistics & Mathematics | Descriptive statistics, probability, Bayes' theorem, vectors, matrices, derivatives, gradients, chain rule |
-| Machine Learning | Linear Regression, Logistic Regression, KNN, Decision Trees, anomaly detection, cross-validation, regularization, model evaluation |
-| Deep Learning | ANN, forward propagation, backpropagation, activation functions, loss functions, gradient descent, Adam |
-| Deep Learning Tools | PyTorch, tensors, autograd, training loops, GPU fundamentals |
-| NLP | Text preprocessing, tokenization, Bag of Words, TF-IDF, word embeddings, RNN, LSTM, GRU |
-| Generative AI foundations | LLM concepts, embeddings, semantic retrieval, basic RAG workflow |
-| Algorithms | Greedy Algorithms, CSP, backtracking, MRV, LCV, forward checking |
+| Statistics & mathematics | Probability, descriptive statistics, Bayes' theorem, vectors, matrices, derivatives, gradients, chain rule |
+| Machine Learning | Linear Regression, Logistic Regression, KNN, Decision Trees, anomaly detection, model evaluation |
+| Deep Learning | ANN fundamentals, forward propagation, backpropagation, activation and loss functions, gradient descent, Adam |
+| Deep Learning tools | PyTorch, tensors, autograd, training loops, optimizers, GPU fundamentals |
+| NLP | Preprocessing, tokenization, Bag of Words, TF-IDF, embeddings, RNN, LSTM, GRU |
+| AI foundations | Embeddings, semantic retrieval, basic RAG workflows |
+| Algorithms | Greedy algorithms, CSP, backtracking, MRV, LCV, forward checking |
 | Tools | Git, GitHub, Jupyter, Google Colab, VS Code, MongoDB Compass |
-| App development exposure | Streamlit, Gradio, FastAPI, Uvicorn |
+| Application development | Streamlit, Flet, Gradio, FastAPI |
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. [AI Animal Classifier](https://github.com/Kangna137/AI-Animal-Classifier)
-**Computer Vision · Deep Learning · PyTorch**
+**Computer Vision · Deep Learning · PyTorch · ResNet18 · Flet**
 
-- Image classification across 10 animal categories using ResNet18.
-- PyTorch training and evaluation workflow with CUDA support.
-- Desktop interface built with Flet, including confidence and Top-3 predictions.
-- The repository README reports **94.10% test accuracy**.
+- Classifies images across 10 animal categories using a ResNet18 model.
+- Includes model training and evaluation scripts with optional CUDA support.
+- Desktop application presents the predicted class, confidence score, and Top-3 predictions.
+- See the repository for implementation details, evaluation methodology, and current limitations.
 
 ### 2. [ML Algorithm Lab](https://github.com/Kangna137/ML-Algorithm-Lab)
 **Machine Learning · Python · NumPy · Streamlit**
 
-- Educational implementations of five ML algorithms using NumPy.
+- Implements five machine-learning algorithms with NumPy.
 - Includes Linear Regression, Logistic Regression, KNN, Decision Tree, and a Neural Network.
-- Interactive CSV exploration, model training, evaluation metrics, and visual diagnostics.
-- Built to make algorithm workflows easier to inspect and understand.
+- Provides CSV exploration, model training, evaluation metrics, and visual diagnostics through a Streamlit dashboard.
+- Documents algorithm-specific task and input constraints.
 
 ### 3. [Retail Transaction Anomaly Detection](https://github.com/Kangna137/retail-transaction-anomaly-detection)
 **Data Science · Unsupervised Learning · Scikit-learn**
 
-- End-to-end anomaly-detection workflow on 524,878 cleaned transaction rows.
-- Data cleaning, exploratory analysis, feature engineering, and Isolation Forest.
-- Identifies **potential anomalies for manual review**, not confirmed fraud.
-- Exports predictions and anomaly scores for investigation.
+- Applies an end-to-end anomaly-detection workflow to retail transaction data.
+- Covers data cleaning, exploratory analysis, feature engineering, and Isolation Forest.
+- Flags unusual transactions for further investigation; anomaly predictions are not confirmed fraud labels.
 
 ### 4. [World Population Analysis Dashboard](https://github.com/Kangna137/World-Population-Analysis-Dashboard)
-**Data Analytics · Power BI · DAX**
+**Data Analytics · Power BI · Power Query · DAX**
 
-- Interactive analysis of population and demographic indicators across 234 countries and territories.
-- Three dashboard views: world population, demographic analysis, and geographic analysis.
-- Uses Power Query, DAX, and visual analytics.
-- Dataset reference includes the UN World Population Prospects.
+- Explores population and demographic indicators across 234 countries and territories.
+- Presents world population, demographic, and geographic dashboard views.
+- Uses data transformation and interactive visual analytics to support exploration.
 
-## 📚 Knowledge Already Covered
+## Current Learning Focus
 
-- **Data analytics:** Excel, Power BI, Tableau, data cleaning, EDA, visualization.
-- **Statistics and mathematics:** probability, Bayes' theorem, descriptive statistics, differentiation, gradients, and chain rule.
-- **Machine Learning:** core supervised/unsupervised concepts, model training, evaluation, overfitting/underfitting, cross-validation, and L1/L2 regularization.
-- **Deep Learning:** ANN foundations, forward propagation, backpropagation, activation functions, loss functions, and optimization.
-- **PyTorch practice:** tensors, autograd, training loops, optimizers, GPU fundamentals, and ANN implementation.
-- **NLP foundations:** preprocessing, tokenization, BoW, TF-IDF, embeddings, RNN, LSTM, and GRU.
-- **AI problem solving:** CSP, backtracking, MRV, LCV, forward checking, and Greedy Algorithm fundamentals.
-- **RAG foundations:** PDF text extraction, chunking, embeddings, MongoDB storage, and semantic retrieval.
+- Strengthening machine-learning fundamentals and interview problem solving.
+- Practising forward propagation, loss calculation, gradient descent, and optimization.
+- Improving model evaluation and the reliability of end-to-end project workflows.
 
-## 🎯 Current Focus
+## How I Work
 
-- Machine Learning interview preparation.
-- Completing practical ML algorithm exercises and evaluation.
-- Greedy Algorithms and problem-solving practice.
-- Continuing the Customer Churn Prediction project.
+1. Understand the problem and the underlying concepts.
+2. Prepare and inspect the data.
+3. Implement the model or analytical workflow.
+4. Evaluate results and investigate errors.
+5. Document assumptions, limitations, and reproducible steps.
 
-## 🗺️ Next Learning Goals
-
-1. CNNs and Computer Vision.
-2. Attention mechanisms and Transformer architecture.
-3. Advanced NLP and pretrained language models.
-4. Generative AI and LLM application development.
-5. Advanced RAG and retrieval evaluation.
-6. AI agents and tool-using workflows.
-7. Deployment, MLOps, and LLM observability.
-8. AI safety and LLM security.
-
-*These are planned learning goals, not claims of completed expertise.*
-
-## 🧭 How I Learn
-
-- Understand the intuition before coding.
-- Study the relevant mathematics alongside each topic.
-- Implement concepts independently and test them.
-- Evaluate results and understand limitations.
-- Document what is completed and what remains.
-
-## 🤝 Connect
+## Connect
 
 - GitHub: [@Kangna137](https://github.com/Kangna137)
-- LinkedIn: (https://www.linkedin.com/in/kangna-sarahia-732b65450/).
+- LinkedIn: [Kangna Sarahia](https://www.linkedin.com/in/kangna-sarahia-732b65450/)
 
 <div align="center">
 
