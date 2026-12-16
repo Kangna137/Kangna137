@@ -33,8 +33,8 @@ I build practical projects involving data analysis, machine learning, neural net
 | Machine Learning | Linear Regression, Logistic Regression, KNN, Decision Trees, Isolation Forest, model evaluation |
 | Deep Learning | ANN, forward propagation, backpropagation, activation and loss functions, gradient descent |
 | Deep Learning tools | PyTorch, tensors, autograd, training loops, optimizers, GPU fundamentals |
-| AI foundations | Embeddings, semantic retrieval, basic RAG workflows |
-| Algorithms | Greedy algorithms, CSP, backtracking, MRV, LCV, forward checking |
+| AI foundations | Embeddings, semantic retrieval, introductory RAG workflows |
+| Search & problem solving | Constraint Satisfaction Problems (CSP), backtracking, MRV, LCV, forward checking (learning and practice) |
 | Tools & applications | Git, GitHub, Jupyter, Google Colab, VS Code, Streamlit, Gradio, Flet |
 
 ## Featured Projects
@@ -51,8 +51,7 @@ I build practical projects involving data analysis, machine learning, neural net
 
 - Implements a 30–8–1 feedforward neural network from scratch using NumPy.
 - Covers ReLU, sigmoid, binary cross-entropy, backpropagation, and gradient descent.
-- Includes batch prediction through Gradio with input validation and a saved feature scaler.
-- Includes a Gradio interface for CSV-based predictions.
+- Includes a Gradio interface for CSV-based batch predictions, input validation, and a saved feature scaler.
 - **Educational project only; not for medical diagnosis or clinical decisions.**
 
 ### 3. [Retail Transaction Anomaly Detection](https://github.com/Kangna137/retail-transaction-anomaly-detection)
