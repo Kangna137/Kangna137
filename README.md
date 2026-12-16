@@ -51,7 +51,7 @@ I build practical projects involving data analysis, machine learning, neural net
 
 - Implements a 30–8–1 feedforward neural network from scratch using NumPy.
 - Covers ReLU, sigmoid, binary cross-entropy, backpropagation, and gradient descent.
-- Reports 97.37% accuracy on one held-out test split of 114 samples, with a confusion matrix and class-wise metrics.
+- Includes batch prediction through Gradio with input validation and a saved feature scaler.
 - Includes a Gradio interface for CSV-based predictions.
 - **Educational project only; not for medical diagnosis or clinical decisions.**
 
