@@ -85,8 +85,7 @@ I build practical projects involving data analysis, machine learning, neural net
 ## Connect
 
 - GitHub: [@Kangna137](https://github.com/Kangna137)
-- LinkedIn: [Kangna Sarahia](https://www.linkedin.com/in/kangna-sarahia-732b65450/)
-
+- LinkedIn: www.linkedin.com/in/kangna-sarahia-732b65450
 <div align="center">
 
 **Learning continuously. Building thoughtfully. Improving with every project.**
